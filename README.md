@@ -30,3 +30,8 @@ Qiymət yalnız pərakəndə; "Topdan" heç vaxt. Qadın üzü göstərilmir. Mu
 ## Qeyd
 `render.sh` bulud mühitində quraşdırılmış Chrome-dan istifadə edir; kompüterinizdə Remotion öz Chrome-unu endirir.
 Remotion lisenziyası: fərdi şəxslər və ≤3 işçili şirkətlər üçün pulsuz.
+
+## Səs yazıları
+Hər cümlənin səsi `public/products/<slug>/vo/rawNN.json` faylında saxlanır və GitHub-a yüklənir.
+Mətn dəyişməyibsə, `voice.py` köhnə (bəyənilmiş) yazını işlədir, səs yenidən yaradılmır.
+Bir cümlənin səsini bəyənmədinizsə, onun `rawNN.json` faylını silin və `python3 scripts/voice.py <slug>` işlədin.

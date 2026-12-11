@@ -1,4 +1,3 @@
 node_modules
 out
-public/products/*/vo/raw*.json
 public/products/*/vo/l*.mp3
