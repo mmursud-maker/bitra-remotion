@@ -5,8 +5,8 @@
 ## Yeni məhsul üçün video
 1. `public/products/<slug>/img/` qovluğuna şəkilləri qoyun (yüksək keyfiyyətli, rəsmi).
 2. `public/products/<slug>/spec.json` yazın (nümunə: `ldnio-y2`):
-   - `lines` — səs mətni (`say`). Brend adları bir söz kimi oxunsun deyə səsdə `Ldnio` yazın,
-     altyazıda düzgün görünməsi üçün `"show": {"Ldnio": "LDNIO"}`.
+   - `lines` — səs mətni (`say`). Brend adları bir söz kimi oxunsun deyə səsdə `LDNIO` yazın,
+     altyazıda düzgün görünməsi üçün `"show": {"LDNIO": "LDNIO"}`.
    - `scenes` — hər cümləyə bir səhnə (`line` = cümlə nömrəsi).
 3. Render: `./render.sh <slug> bitra` (və ya `notepal`) → `out/bitra-<slug>.mp4`
 

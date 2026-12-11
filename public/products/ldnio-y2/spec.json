@@ -2,27 +2,152 @@
   "title": "LDNIO Y2 Gecə lampası",
   "brand": "bitra",
   "lines": [
-    {"say": "Gecə işığı yandırıb, hamını oyadırsan?"},
-    {"say": "Ldnio Y2 gecə lampası. Sadəcə rozetkaya tax.", "show": {"Ldnio": "LDNIO"}},
-    {"say": "Otaq qaralanda, özü yanır."},
-    {"say": "Yumşaq, isti işıq. Gözü yormur."},
-    {"say": "Körpə otağı, yataq otağı və pilləkən üçün ideal."},
-    {"say": "Parlaqlığı tənzimlə, son ayarı yadda saxlayır."},
-    {"say": "Cəmi yarım vat işlədir."},
-    {"say": "Qiyməti cəmi on beş manat. Sifariş üçün, WhatsApp-a yaz!"}
+    {
+      "say": "Gecə işığı yandırıb, hamını oyadırsan?"
+    },
+    {
+      "say": "LDNIO Y2 gecə lampası. Sadəcə rozetkaya tax.",
+      "model": "eleven_v3"
+    },
+    {
+      "say": "Otaq qaralanda, özü yanır."
+    },
+    {
+      "say": "Yumşaq, isti işıq. Gözü yormur."
+    },
+    {
+      "say": "Körpə otağı, yataq otağı və pilləkən üçün ideal."
+    },
+    {
+      "say": "Parlaqlığı tənzimlə, son ayarı yadda saxlayır."
+    },
+    {
+      "say": "Cəmi yarım vat işlədir."
+    },
+    {
+      "say": "Qiyməti cəmi on beş manat. Sifariş üçün, WhatsApp-a yaz!"
+    }
   ],
   "scenes": [
-    {"line": 1, "type": "hook", "big": "03:00", "small": "gecə saat", "flash": true},
-    {"line": 2, "type": "product", "image": "img/side.jpg",
-      "chips": [{"text": "LDNIO Y2", "pos": "tl"}, {"text": "Gecə lampası", "pos": "br", "style": "dark"}],
-      "swap": {"atWord": 4, "image": "img/plug.jpg", "chips": [{"text": "EU ştepsel · 220V", "pos": "bl", "style": "blue"}]}},
-    {"line": 3, "type": "glow", "image": "img/front.png", "onWord": 2, "chips": [{"text": "Avtomatik işıq sensoru", "pos": "tc", "style": "light", "atWord": 3}]},
-    {"line": 4, "type": "photo", "image": "img/wall.jpg", "chips": [{"text": "3500K isti işıq", "pos": "tl"}, {"text": "360° dairəvi", "pos": "br", "style": "dark", "atWord": 2}]},
-    {"line": 5, "type": "grid", "image": "img/grid.jpg",
-      "labels": [{"text": "Körpə otağı", "atWord": 0}, {"text": "Yataq otağı", "atWord": 2}, {"text": "Çarpayı yanı", "atWord": 3}, {"text": "Pilləkən", "atWord": 5}]},
-    {"line": 6, "type": "levels", "image": "img/front.png", "bg": "img/mem.jpg", "atWord": 1, "chips": [{"text": "Yaddaş funksiyası", "pos": "tl", "atWord": 4}]},
-    {"line": 7, "type": "counter", "value": 0.5, "decimals": 1, "unit": " W", "sub": "ildə ≈ 1 kVt·saat"},
-    {"line": 8, "type": "end", "image": "img/front.png", "product": "LDNIO Y2 Gecə lampası", "price": "15 AZN", "priceWord": 2, "waWord": 7}
+    {
+      "line": 1,
+      "type": "hook",
+      "big": "03:00",
+      "small": "gecə saat",
+      "flash": true
+    },
+    {
+      "line": 2,
+      "type": "product",
+      "image": "img/side.jpg",
+      "chips": [
+        {
+          "text": "LDNIO Y2",
+          "pos": "tl"
+        },
+        {
+          "text": "Gecə lampası",
+          "pos": "br",
+          "style": "dark"
+        }
+      ],
+      "swap": {
+        "atWord": 4,
+        "image": "img/plug.jpg",
+        "chips": [
+          {
+            "text": "EU ştepsel · 220V",
+            "pos": "bl",
+            "style": "blue"
+          }
+        ]
+      }
+    },
+    {
+      "line": 3,
+      "type": "glow",
+      "image": "img/front.png",
+      "onWord": 2,
+      "chips": [
+        {
+          "text": "Avtomatik işıq sensoru",
+          "pos": "tc",
+          "style": "light",
+          "atWord": 3
+        }
+      ]
+    },
+    {
+      "line": 4,
+      "type": "photo",
+      "image": "img/wall.jpg",
+      "chips": [
+        {
+          "text": "3500K isti işıq",
+          "pos": "tl"
+        },
+        {
+          "text": "360° dairəvi",
+          "pos": "br",
+          "style": "dark",
+          "atWord": 2
+        }
+      ]
+    },
+    {
+      "line": 5,
+      "type": "grid",
+      "image": "img/grid.jpg",
+      "labels": [
+        {
+          "text": "Körpə otağı",
+          "atWord": 0
+        },
+        {
+          "text": "Yataq otağı",
+          "atWord": 2
+        },
+        {
+          "text": "Çarpayı yanı",
+          "atWord": 3
+        },
+        {
+          "text": "Pilləkən",
+          "atWord": 5
+        }
+      ]
+    },
+    {
+      "line": 6,
+      "type": "levels",
+      "image": "img/front.png",
+      "bg": "img/mem.jpg",
+      "atWord": 1,
+      "chips": [
+        {
+          "text": "Yaddaş funksiyası",
+          "pos": "tl",
+          "atWord": 4
+        }
+      ]
+    },
+    {
+      "line": 7,
+      "type": "counter",
+      "value": 0.5,
+      "decimals": 1,
+      "unit": " W",
+      "sub": "ildə ≈ 1 kVt·saat"
+    },
+    {
+      "line": 8,
+      "type": "end",
+      "image": "img/front.png",
+      "product": "LDNIO Y2 Gecə lampası",
+      "price": "15 AZN",
+      "priceWord": 2,
+      "waWord": 7
+    }
   ],
   "whatsapp": "010 433 68 58",
   "site": "bitra.az"

@@ -11,12 +11,12 @@ key = os.environ.get("ELEVENLABS_API_KEY", "proxy")  # bulud mühitində proksi 
 T, out = LEAD, []
 for i, ln in enumerate(spec["lines"], 1):
     raw = f"{d}/vo/raw{i:02d}.json"
-    if not os.path.exists(raw) or json.load(open(raw)).get("say") != ln["say"]:
-        body = json.dumps({"text": ln["say"], "model_id": "eleven_v4", "language_code": "az",
+    if not os.path.exists(raw) or json.load(open(raw)).get("say") != ln["say"] or json.load(open(raw)).get("model", "eleven_v4") != ln.get("model", "eleven_v4"):
+        body = json.dumps({"text": ln["say"], "model_id": ln.get("model", "eleven_v4"), "language_code": "az",
                            "voice_settings": {"stability": 0.5, "similarity_boost": 0.8}}).encode()
         req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}/with-timestamps?output_format=mp3_44100_128",
                                      data=body, headers={"Content-Type": "application/json", "xi-api-key": key})
-        j = json.loads(urllib.request.urlopen(req, timeout=120).read()); j["say"] = ln["say"]
+        j = json.loads(urllib.request.urlopen(req, timeout=120).read()); j["say"] = ln["say"]; j["model"] = ln.get("model", "eleven_v4")
         json.dump(j, open(raw, "w"), ensure_ascii=False)
     j = json.load(open(raw)); al = j.get("normalized_alignment") or j["alignment"]
     ch, st, en = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
